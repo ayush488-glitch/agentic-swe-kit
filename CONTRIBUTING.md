@@ -21,8 +21,8 @@ That's it. The system is additive. You never need to modify existing skills.
 
 ### Step 1: Generate Wiki Concept Pages
 
-Process your source material (a book, a domain, a specification) into
-individual concept pages using the book-to-skill-pipeline.
+Process your source material (a domain, a specification, or a body of research)
+into individual concept pages using the book-to-skill-pipeline.
 
 Each concept page lives at:
   wiki/<domain-name>/concepts/<Concept-Name>.md
@@ -110,5 +110,10 @@ Before submitting, check:
 
 ## Questions
 
-Open an issue with the label [question] and describe what domain you want
+Open an issue with the label `[question]` and describe what domain you want
 to add. We'll help you map it to the existing phase structure.
+
+Want to propose a new wiki concept without a full skill? Open an issue with
+label `[wiki]` — concept-only contributions are welcome. A concept page
+without a skill is still useful: it enriches the knowledge graph and
+other skills can reference it immediately.
